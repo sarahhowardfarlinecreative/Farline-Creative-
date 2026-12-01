@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact | FARLINE Creative</title>
-<meta name="description" content="Get in touch with FARLINE Creative in Bantham, South Devon. No big pitch, just a conversation: hello@farlinecreative.com">
+<meta name="description" content="Start a conversation with FARLINE Creative in Bantham, South Devon. Tell us what you're working on: no big pitch, just a conversation.">
 <link rel="canonical" href="https://farlinecreative.com/contact">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/site.css">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FARLINE Creative">
 <meta property="og:title" content="Contact | FARLINE Creative">
-<meta property="og:description" content="Get in touch with FARLINE Creative in Bantham, South Devon. No big pitch, just a conversation: hello@farlinecreative.com">
+<meta property="og:description" content="Start a conversation with FARLINE Creative in Bantham, South Devon. Tell us what you're working on: no big pitch, just a conversation.">
 <meta property="og:url" content="https://farlinecreative.com/contact">
 </head>
 <body>
@@ -31,15 +31,107 @@
   </div>
 </div>
 
-<section class="wrap split contact">
-  <h2>Get in touch</h2>
-  <div>
+<section class="wrap split contact" id="start" aria-labelledby="start-title">
+  <div class="contact-intro">
+    <h2 id="start-title">Start a conversation</h2>
     <p class="lede">Tell us a little about what you're working on and what you'd like to make happen. No big pitch. No pressure. Just a conversation.</p>
-    <p class="address"><a href="mailto:hello@farlinecreative.com">hello@farlinecreative.com</a></p>
-    <a class="button" href="mailto:hello@farlinecreative.com?subject=Starting%20a%20conversation">Email us</a>
-    <p>Bantham, South Devon</p>
-    <p>And if a meeting room isn't your thing, we're happy to walk and talk along the coast.</p>
-    <p class="todo"><strong>To decide:</strong> whether to add an enquiry form (name, business, what you're working on, how you heard about us). It needs a free form service connected at launch.</p>
+    <p>Every message comes straight to Sarah, and she replies personally, usually within two working days. <span class="todo-inline">To add: confirm the reply time</span></p>
+    <p>Prefer email? <a href="mailto:hello@farlinecreative.com">hello@farlinecreative.com</a></p>
+    <p class="muted">And if a meeting room isn't your thing, we're happy to walk and talk along the coast. Bantham, South Devon.</p>
+  </div>
+
+  <div>
+    <form id="enquiry" class="enquiry" method="post" action="" data-endpoint="" novalidate>
+      <input type="hidden" name="_subject" value="New enquiry from farlinecreative.com">
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+
+      <div class="pair">
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+          <p class="error" id="e-name" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
+          <p class="error" id="e-email" hidden></p>
+        </div>
+      </div>
+
+      <div class="pair">
+        <div class="field">
+          <label for="f-business">Business <span class="opt">optional</span></label>
+          <input id="f-business" name="business" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="f-website">Website <span class="opt">optional</span></label>
+          <input id="f-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.co.uk">
+        </div>
+      </div>
+
+      <fieldset class="field">
+        <legend>What might help? <span class="opt">optional, choose any</span></legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="interest" value="The Marketing MOT"><span>The Marketing MOT</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="Find Your Story"><span>Find Your Story</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="Story in Action"><span>Story in Action</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="Your Creative Partner"><span>Your Creative Partner</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="Photography"><span>Photography</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="Not sure yet"><span>Not sure yet</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="f-message">What are you working on?</label>
+        <p class="hint" id="h-message">The business, what's on your mind, and what you'd love to make happen. A few lines is plenty.</p>
+        <textarea id="f-message" name="message" rows="6" required aria-describedby="h-message e-message"></textarea>
+        <p class="error" id="e-message" hidden></p>
+      </div>
+
+      <div class="pair">
+        <div class="field">
+          <label for="f-when">When would you like to start? <span class="opt">optional</span></label>
+          <select id="f-when" name="timing">
+            <option value="">Choose one</option>
+            <option>As soon as possible</option>
+            <option>In the next month or two</option>
+            <option>Ahead of next season</option>
+            <option>Just exploring for now</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-heard">How did you hear about us? <span class="opt">optional</span></label>
+          <input id="f-heard" name="heard" type="text">
+        </div>
+      </div>
+
+      <fieldset class="field">
+        <legend>How would you like to talk? <span class="opt">optional</span></legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="talk" value="Phone call"><span>Phone call</span></label>
+          <label class="chip"><input type="radio" name="talk" value="Video call"><span>Video call</span></label>
+          <label class="chip"><input type="radio" name="talk" value="Over coffee"><span>Over coffee</span></label>
+          <label class="chip"><input type="radio" name="talk" value="A walk along the coast"><span>A walk along the coast</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field" id="phone-field">
+        <label for="f-phone">Phone <span class="opt">optional, if you'd rather we called</span></label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+      </div>
+
+      <p class="consent">We'll only use your details to reply to you. <span class="todo-inline">To add: link to a privacy notice page</span></p>
+      <p class="form-status" role="status" aria-live="polite"></p>
+      <button class="button" type="submit">Send message</button>
+    </form>
+
+    <div id="enquiry-done" class="enquiry-done" tabindex="-1" hidden>
+      <h3>Thank you<span class="who"></span>.</h3>
+      <p>Your message is with Sarah. She'll reply personally, usually within two working days.</p>
+      <p class="todo preview-note" hidden><strong>Preview only:</strong> nothing was sent. The form starts sending once it's connected at launch.</p>
+    </div>
+
+    <p class="todo"><strong>To do at launch:</strong> connect the form: Sarah creates a free Formspree form that delivers to her business inbox, and its address goes into the form's data-endpoint. Until then, pressing Send shows the thank-you message without sending anything.</p>
   </div>
 </section>
 </main>
@@ -51,5 +143,6 @@
     <p>Family and lifestyle photography: <a href="https://www.sarahhoward.photography/">Sarah Howard Photography</a></p>
   </div>
 </footer>
+<script src="js/enquiry.js" defer></script>
 </body>
 </html>

@@ -21,7 +21,7 @@ Keep this repository to website files only. Plans, client notes and anything pri
 | `contact.html` | Contact |
 | `404.html` | Shown for addresses that don't exist |
 
-Shared styles are in `css/site.css`. Fonts (Jost and Syncopate) are hosted in `fonts/` rather than loaded from Google, with their licences.
+Shared styles are in `css/site.css`; the enquiry form's checks and sending are in `js/enquiry.js`. Fonts (Jost and Syncopate) are hosted in `fonts/` rather than loaded from Google, with their licences.
 
 ## Photographs
 
@@ -46,7 +46,9 @@ Everything still missing is marked on the pages with a dashed coral box (class `
 - [ ] Photography half-day rate (Services)
 - [ ] Photographs (see the table above)
 - [ ] Fireside Sessions page: live at launch, or later
-- [ ] Contact: enquiry form or email only
+- [ ] Enquiry form: create a free Formspree form that delivers to Sarah's business inbox and put its address in `data-endpoint` on the form in `contact.html` (until then, Send shows the thank-you message without sending)
+- [ ] Privacy notice page, linked from the form
+- [ ] Confirm the reply time stated on Contact (two working days)
 - [ ] hello@farlinecreative.com receiving email
 - [ ] Remove every `todo` box
 - [ ] Connect Cloudflare Pages to this repository and add farlinecreative.com
