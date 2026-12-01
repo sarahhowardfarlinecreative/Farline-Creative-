@@ -20,6 +20,7 @@ Keep this repository to website files only. Plans, client notes and anything pri
 | `fireside-sessions.html` | Fireside Sessions |
 | `contact.html` | Contact |
 | `privacy.html` | Privacy notice (UK GDPR), linked from the form and every footer |
+| `cookies.html` | Cookie policy: no tracking cookies; cookieless visitor statistics |
 | `404.html` | Shown for addresses that don't exist |
 
 Shared styles are in `css/site.css`; the enquiry form's checks and sending are in `js/enquiry.js`. Fonts (Jost and Syncopate) are hosted in `fonts/` rather than loaded from Google, with their licences.
@@ -55,3 +56,5 @@ Everything still missing is marked on the pages with a dashed coral box (class `
 - [ ] hello@farlinecreative.com receiving email
 - [ ] Remove every `todo` box
 - [ ] Connect Cloudflare Pages to this repository and add farlinecreative.com
+- [ ] Turn on Cloudflare Web Analytics for the Pages project (Manage > Web Analytics > Enable); it adds its own snippet, no code change needed
+- [ ] Verify the domain in Google Search Console and submit sitemap.xml
