@@ -19,6 +19,7 @@ Keep this repository to website files only. Plans, client notes and anything pri
 | `about.html` | About Sarah |
 | `fireside-sessions.html` | Fireside Sessions |
 | `contact.html` | Contact |
+| `privacy.html` | Privacy notice (UK GDPR), linked from the form and every footer |
 | `404.html` | Shown for addresses that don't exist |
 
 Shared styles are in `css/site.css`; the enquiry form's checks and sending are in `js/enquiry.js`. Fonts (Jost and Syncopate) are hosted in `fonts/` rather than loaded from Google, with their licences.
@@ -47,7 +48,9 @@ Everything still missing is marked on the pages with a dashed coral box (class `
 - [ ] Photographs (see the table above)
 - [ ] Fireside Sessions page: live at launch, or later
 - [ ] Enquiry form: create a free Formspree form that delivers to Sarah's business inbox and put its address in `data-endpoint` on the form in `contact.html` (until then, Send shows the thank-you message without sending)
-- [ ] Privacy notice page, linked from the form
+- [ ] Privacy notice: Sarah checks every section, fills the business structure, postal address and ICO registration number, and confirms the retention periods suit her
+- [ ] Pay the ICO data protection fee (most sole traders and small businesses must, unless exempt)
+- [ ] Formspree: accept its data processing terms and confirm its safeguards for UK data before connecting
 - [ ] Confirm the reply time stated on Contact (two working days)
 - [ ] hello@farlinecreative.com receiving email
 - [ ] Remove every `todo` box

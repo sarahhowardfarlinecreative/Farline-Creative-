@@ -263,3 +263,21 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 @media (max-width: 760px) {
   .enquiry .pair { grid-template-columns: 1fr; }
 }
+
+/* Long-form text: privacy notice */
+.prose { max-width: 44rem; padding-top: clamp(2rem, 5vw, 3.5rem); }
+.prose h2 { font-size: clamp(1.5rem, 2.6vw, 1.9rem); margin: 3rem 0 1rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose h3 { font-size: 1.15rem; margin: 1.75rem 0 0.5rem; }
+.prose p, .prose li { max-width: var(--measure); }
+.prose p { margin: 0 0 1em; }
+.prose ul { margin: 0 0 1.25em; padding-left: 1.2rem; }
+.prose li { margin: 0.35rem 0; }
+.summary { background: var(--mist); border-radius: 14px; padding: clamp(1.25rem, 3vw, 2rem); margin-bottom: 1rem; }
+.summary h2 { margin-top: 0; }
+.summary ul { margin-bottom: 0; }
+.table-scroll { overflow-x: auto; margin: 0 0 1.5rem; }
+.prose table { width: 100%; border-collapse: collapse; font-size: 1rem; min-width: 34rem; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 0.8rem 1rem 0.8rem 0; border-bottom: 1px solid var(--hair); }
+.prose th { font-weight: 600; border-bottom-color: var(--ink); }
+.updated { color: var(--stone); font-size: 0.98rem; }
